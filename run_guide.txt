@@ -1,0 +1,16 @@
+# 1. Extract archive, enter folder
+cd customer-churn-engine
+
+# 2. Create & activate venv
+python -m venv venv
+venv\Scripts\activate          # Windows
+source venv/bin/activate       # Mac/Linux
+
+# 3. Install
+pip install -r requirements.txt
+
+# 4. Train (one time only)
+python main.py train
+
+# 5. Run dashboard
+streamlit run app/app.py       # → http://localhost:8501
